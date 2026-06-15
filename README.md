@@ -8,39 +8,108 @@ Duration:10th june 2026 to 10th july 2026
 
 Domain:Fronted-Developement
 
-Project Overview:
+## Responsive Image Gallery
 
-This project consists of four frontend web development tasks designed to strengthen skills in HTML, CSS, and JavaScript. The tasks focus on creating interactive, responsive, and user-friendly web applications while applying modern web development practices.
+## Overview
 
-Task-1. Image Gallery
+This project is a **Responsive Image Gallery** developed using **HTML, CSS, and JavaScript**. It allows users to browse images in an attractive gallery layout, filter images by category, and view images in a fullscreen lightbox with navigation controls.
 
-The Image Gallery project allows users to view and navigate images through an attractive and responsive interface. It includes image previews, navigation controls, hover effects, smooth transitions, and optional filtering features. This task helps in understanding DOM manipulation, event handling, and responsive layouts.
+The application demonstrates core front-end development concepts such as responsive design, DOM manipulation, event handling, image filtering, and interactive user interfaces.
 
-Task-2. Calculator
+## Features
 
-The Calculator project is a web-based application that performs basic arithmetic operations such as addition, subtraction, multiplication, and division. It features a clean user interface, real-time display updates, user input handling, and optional keyboard support. This task demonstrates the use of JavaScript for implementing application logic and interactive functionality.
+### 1. Responsive Grid Layout
 
-Task-3. Personal Portfolio Website
+* Automatically adjusts to different screen sizes.
+* Uses CSS Grid for a clean and flexible layout.
+* Provides an optimal viewing experience on desktops, tablets, and mobile devices.
 
-The Portfolio Website serves as a personal online profile that showcases skills, projects, resume details, and contact information. The website is fully responsive and includes smooth scrolling, animations, and modern design elements. This task focuses on creating professional web layouts and presenting personal achievements effectively.
+### 2. Category-Based Filtering
 
-Task-4. Music Player
+* Users can filter images by:
 
-The Music Player project provides an interactive interface for playing audio files. Users can play, pause, skip tracks, adjust volume, and view song details such as title, artist, and duration. Additional features may include playlists and autoplay functionality. This task introduces working with multimedia elements and JavaScript audio controls.
+  * All
+  * Nature
+  * Animals
+  * City
+* JavaScript dynamically shows or hides images based on the selected category.
 
-Project Objectives:
+### 3. Interactive Hover Effects
 
-Develop proficiency in HTML, CSS, and JavaScript.
-Build responsive and interactive web applications.
-Understand DOM manipulation and event handling.
-Improve UI/UX design skills.
-Learn how to organize and structure frontend projects.
-Technologies Used
-HTML5 – Structure and content.
-CSS3 – Styling, animations, and responsive design.
-JavaScript (ES6) – Functionality and interactivity.
+* Smooth image zoom effect on hover.
+* Card elevation effect using CSS transforms and shadows.
+* Enhances visual appeal and user engagement.
 
-Expected Outcome:
-Upon completion, the project will demonstrate the ability to create modern, responsive, and interactive web applications, providing a strong foundation in frontend web development and practical experience in building real-world projects.
+### 4. Lightbox Image Viewer
+
+* Displays selected images in fullscreen mode.
+* Dark overlay focuses attention on the selected image.
+* Easy image viewing experience without leaving the page.
+
+### 5. Image Navigation
+
+* Previous and Next buttons allow users to browse images inside the lightbox.
+* Circular navigation ensures continuous image browsing.
+
+### 6. Keyboard Controls
+
+* Right Arrow → Next Image
+* Left Arrow → Previous Image
+* Escape Key → Close Lightbox
+
+### 7. Mobile-Friendly Design
+
+* Responsive layout adapts to smaller screens.
+* Lightbox images resize appropriately for mobile devices.
+
+## Technologies Used
+
+* HTML5
+* CSS3
+* JavaScript (ES6)
+
+## Project Structure
+
+```text
+Responsive-Image-Gallery/
+│
+├── index.html
+├── style.css (optional if separated)
+├── script.js (optional if separated)
+└── README.md
+```
+
+## How It Works
+
+1. Images are displayed in a responsive grid.
+2. Users select a category to filter images.
+3. Clicking an image opens it in a fullscreen lightbox.
+4. Navigation buttons and keyboard shortcuts allow image browsing.
+5. The lightbox can be closed using the close button or the Escape key.
+
+## Learning Outcomes
+
+Through this project, I learned:
+
+* Responsive web design principles.
+* CSS Grid and Flexbox layouts.
+* JavaScript DOM manipulation.
+* Event listeners and keyboard events.
+* Image filtering techniques.
+* Creating interactive user interfaces.
+* Implementing lightbox functionality.
+
+## Future Enhancements
+
+* Search functionality.
+* Image upload feature.
+* Image captions and descriptions.
+* Download image option.
+* Dark mode support.
+* Dynamic image loading from APIs.
+
+## Conclusion
+
+The Responsive Image Gallery is a modern and interactive web application that demonstrates essential front-end development skills. It combines responsive design, image filtering, lightbox viewing, and keyboard navigation to create a smooth and engaging user experience.
 
 
